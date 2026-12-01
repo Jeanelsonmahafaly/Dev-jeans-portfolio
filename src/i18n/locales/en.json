@@ -49,7 +49,7 @@
   },
   "about": {
     "title": "About Me",
-    "subtitle": "Data & AI Engineer passionate about innovation",
+    "subtitle": "Data & AI Engineer passionate about agentic AI",
     "description": "Data & AI Engineer specialized in data pipelines and applied AI, with strong .NET backend experience.",
     "yearsExperience": "Years of experience",
     "partners": "Partner companies",
@@ -91,7 +91,7 @@
     "teamworkQuality": "reliable, maintainable and high-performance solutions",
     "skills": {
       "development": "Data & AI",
-      "developmentDesc": "Python, ETL / ELT, LLM & RAG",
+      "developmentDesc": "Agentic AI, RAG, AI agents",
       "apis": "REST APIs",
       "apisDesc": "FastAPI, ASP.NET Core",
       "database": "Databases",
@@ -114,7 +114,7 @@
     },
     "myAchievements": "My achievements",
     "passionateAboutAI": "Passionate about AI",
-    "passionateAboutAIDesc": "Specialized in AI automation implementation, I have contributed to the development of AI-based automation agents and completed several personal projects in this field.",
+    "passionateAboutAIDesc": "Specialized in agentic AI and automation, I have contributed to the development of AI agents and RAG agents integrated into business applications, and completed several personal projects in this field.",
     "myTechnicalExpertise": "My technical expertise",
     "technicalExpertiseDesc": "My expertise covers microservices architectures, secure REST API development, automated testing (unit, functional) and CI/CD pipelines (GitLab, Docker, etc.).",
     "education": {
@@ -122,6 +122,18 @@
       "bac": "2018 - Scientific Baccalaureate, Series C, Lycee Manandriana",
       "licence": "2022 - Professional Bachelor's degree, Internet and Intranet Application Development, EMIT University of Fianarantsoa",
       "master": "2024 - Master's degree (M2), Modeling and Computer Engineering, EMIT University of Fianarantsoa"
+    },
+    "agentic": {
+      "title": "Agentic AI, RAG & AI agents",
+      "desc": "I design AI agents that rely on RAG to leverage company data, use tools (MCP) and automate business processes, inside existing applications.",
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "AI agents",
+        "LangChain",
+        "MCP",
+        "Ollama"
+      ]
     }
   },
   "experience": {

@@ -32,7 +32,7 @@
       "Intelligence Artificielle, Machine Learning & Deep Learning",
       "LLM, VLM et IA multimodale",
       "RAG (Retrieval-Augmented Generation) et recherche vectorielle",
-      "Agents IA (LangChain, LlamaIndex, MCP, n8n)",
+      "IA agentique, agents RAG et agents IA (LangChain, LlamaIndex, MCP, n8n)",
       "OCR et traitement documentaire intelligent",
       "Facturation électronique (API PISTE, Chorus Pro, Factur-X, UBL, CII)",
       "Python & FastAPI",
@@ -332,12 +332,12 @@
       ]
     },
     {
-      "period": "Mai - Octobre 2023",
+      "period": "Mai - Juillet 2022",
       "company": "LAZAN'I BETSILEO",
       "position": "Développeur .NET",
       "location": "Madagascar",
       "type": "Stage",
-      "duration": "6 mois",
+      "duration": "3 mois",
       "description": "Plateforme e-commerce de vente de vin.",
       "key_achievements": [
         "Gestion des catégories, du panier et des achats"
@@ -478,8 +478,8 @@
     }
   ],
   "faqs": {
-    "about_experience": "Je suis actuellement Data & AI Engineer chez VISIOcompte depuis février 2026. Auparavant : Backend & AI Developer à l'ESN ILOMAD (juin 2025 - février 2026), Software Developer Backend & Full Stack à l'ESN RTS LINE (février 2024 - juin 2025), puis en 2023 des stages à l'ESN ARATO et chez LAZAN'I BETSILEO. J'ai aussi mené des projets académiques en IA (novembre 2024 - avril 2025). Au total plus de 3 ans d'expérience.",
-    "about_ai": "Je conçois des solutions d'IA appliquées aux processus métier : LLM, RAG, agents IA, OCR et traitement documentaire intelligent, avec LangChain et Ollama (y compris en on-premise), ainsi que des modèles de Machine Learning et Deep Learning (Scikit-learn, TensorFlow, Keras, PyTorch). Je développe aussi des systèmes embarqués intelligents avec IoT.",
+    "about_experience": "Je suis actuellement Data & AI Engineer chez VISIOcompte depuis février 2026. Auparavant : Backend & AI Developer à l'ESN ILOMAD (juin 2025 - février 2026), Software Developer Backend & Full Stack à l'ESN RTS LINE (février 2024 - juin 2025), puis un stage à l'ESN ARATO (mai - octobre 2023) et un stage chez LAZAN'I BETSILEO (mai - juillet 2022). J'ai aussi mené des projets académiques en IA (novembre 2024 - avril 2025). Au total plus de 3 ans d'expérience.",
+    "about_ai": "Je suis spécialisé dans l'IA agentique : agents RAG et agents IA appliqués aux processus métier. Je travaille avec les LLM, l'OCR, le traitement documentaire intelligent, LangChain et Ollama (y compris en on-premise), ainsi que des modèles de Machine Learning et Deep Learning (Scikit-learn, TensorFlow, Keras, PyTorch). Je développe aussi des systèmes embarqués intelligents avec IoT.",
     "about_data_engineering": "En data engineering, je développe des pipelines d'ingestion, de transformation et de traitement des données (ETL / ELT) avec Python, Pandas, Talend, Apache Spark, Databricks, Airflow et DBT, avec la collecte de données (Selenium, Beautiful Soup) et le reporting (Power BI, SSIS, SSAS, SSRS).",
     "about_electronic_invoicing": "Chez VISIOcompte, je crée la plateforme de facturation électronique réglementaire française : API PISTE, Chorus Pro, formats Factur-X, UBL et CII, flux PDP agréée par l'État et normes AFNOR.",
     "about_tech_stack": "Mon stack principal est Python et FastAPI pour la data et l'IA (LangChain, Ollama, bases vectorielles), complété par .NET / ASP.NET Core pour le backend, avec PostgreSQL, RabbitMQ, Redis, OpenSearch, Docker, Kubernetes et Azure. J'utilise aussi React, Angular et Flutter.",

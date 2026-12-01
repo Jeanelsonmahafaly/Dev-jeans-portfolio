@@ -69,6 +69,29 @@ const AboutSection = () => {
             <h3 className="text-2xl font-bold text-white mb-6">
               {t('about.subtitle')}
             </h3>
+
+            {/* Mise en avant : IA agentique, RAG et agents IA */}
+            <div className="mb-6 rounded-xl border border-[#10B981]/50 bg-[#10B981]/10 p-5 shadow-[0_0_30px_rgba(16,185,129,0.12)]">
+              <div className="flex items-center gap-3 mb-3">
+                <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-[#10B981]/20 text-[#10B981]">
+                  <Brain className="w-6 h-6" />
+                </div>
+                <h4 className="text-lg font-bold text-white">{t('about.agentic.title')}</h4>
+              </div>
+              <p className="text-sm leading-relaxed text-gray-300">{t('about.agentic.desc')}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {(t('about.agentic.tags', { returnObjects: true }) as string[]).map((tag, index) => (
+                  <li
+                    key={tag}
+                    className={`rounded-full px-3 py-1 text-xs font-semibold ${
+                      index < 3 ? 'bg-[#10B981] text-gray-950' : 'border border-[#10B981]/40 text-[#10B981]'
+                    }`}
+                  >
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="space-y-4 text-gray-400 leading-relaxed">
               <p>
                 {t('about.intro1')} <span className="font-semibold text-[#10B981]">{t('about.intro1Bold')}</span>{t('about.intro1End')}

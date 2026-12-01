@@ -49,7 +49,7 @@
   },
   "about": {
     "title": "À Propos de Moi",
-    "subtitle": "Data & AI Engineer passionné par l'innovation",
+    "subtitle": "Data & AI Engineer passionné par l'IA agentique",
     "description": "Data & AI Engineer spécialisé dans les pipelines de données et l'IA appliquée, avec une solide expérience backend .NET.",
     "yearsExperience": "Années d'expérience",
     "partners": "ESN partenaires",
@@ -91,7 +91,7 @@
     "teamworkQuality": "fiables, maintenables et performantes",
     "skills": {
       "development": "Data & IA",
-      "developmentDesc": "Python, ETL / ELT, LLM & RAG",
+      "developmentDesc": "IA agentique, RAG, agents IA",
       "apis": "APIs REST",
       "apisDesc": "FastAPI, ASP.NET Core",
       "database": "Bases de données",
@@ -114,7 +114,7 @@
     },
     "myAchievements": "Mes réalisations",
     "passionateAboutAI": "Passionné par l'IA",
-    "passionateAboutAIDesc": "Spécialisé dans la mise en place d'automatisation IA, j'ai contribué au développement d'agents d'automatisation basés sur l'intelligence artificielle et réalisé plusieurs projets personnels dans ce domaine.",
+    "passionateAboutAIDesc": "Spécialisé dans l'IA agentique et l'automatisation, j'ai contribué au développement d'agents IA et d'agents RAG intégrés à des applications métier, et réalisé plusieurs projets personnels dans ce domaine.",
     "myTechnicalExpertise": "Mon expertise technique",
     "technicalExpertiseDesc": "Mon expertise couvre les architectures microservices, le développement d'API REST sécurisées, les tests automatisés (unitaires, fonctionnels) et les pipelines CI/CD (GitLab, Docker, etc.).",
     "education": {
@@ -122,6 +122,18 @@
       "bac": "2018 - Baccalauréat scientifique, Série C, Lycée Manandriana",
       "licence": "2022 - Licence professionnelle, Développement d'applications Internet et Intranet, EMIT Université de Fianarantsoa",
       "master": "2024 - Master II, Modélisation et ingénierie informatique, EMIT Université de Fianarantsoa"
+    },
+    "agentic": {
+      "title": "IA agentique, RAG & agents IA",
+      "desc": "Je conçois des agents IA qui s'appuient sur le RAG pour exploiter les données de l'entreprise, utilisent des outils (MCP) et automatisent les processus métier, au sein des applications existantes.",
+      "tags": [
+        "IA agentique",
+        "RAG",
+        "Agents IA",
+        "LangChain",
+        "MCP",
+        "Ollama"
+      ]
     }
   },
   "experience": {

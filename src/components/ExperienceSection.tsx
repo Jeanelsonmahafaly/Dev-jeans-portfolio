@@ -376,7 +376,7 @@ const ExperienceSection = () => {
         startDate: new Date('2023-05-01')
       },
       {
-        period: isFrench ? "Mai - Oct 2023" : "May - Oct 2023",
+        period: isFrench ? "Mai - Juillet 2022" : "May - July 2022",
         company: "LAZAN'I BETSILEO",
         position: isFrench ? "Développeur .NET" : ".NET Developer",
         location: "Madagascar",
@@ -400,8 +400,8 @@ const ExperienceSection = () => {
           ? ["Développement de la gestion des catégories, du panier et des achats"]
           : ["Development of category, shopping cart and purchase management"],
         technologies: [".NET", "jQuery", "MySQL"],
-        duration: isFrench ? "6 mois" : "6 months",
-        startDate: new Date('2023-05-01')
+        duration: isFrench ? "3 mois" : "3 months",
+        startDate: new Date('2022-05-01')
       }
     ];
   };
