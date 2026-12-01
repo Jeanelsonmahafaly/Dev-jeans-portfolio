@@ -1,142 +1,345 @@
 {
   "profile": {
     "name": "Razafimahafaly Jean Elson",
-    "title": "Développeur .NET & Ingénieur IA",
+    "title": "Data & AI Engineer | Data Engineering, Intelligence Artificielle, Machine Learning, LLM & RAG",
     "email": "jelsonmahafaly@gmail.com",
-    "phone": "+261 34 21 166 56",
+    "phone": "+261 34 72 166 56",
     "location": "Antananarivo, Madagascar",
-    "bio": "Développeur .NET passionné par l'innovation et l'intelligence artificielle. Avec plus de 2 ans d'expérience, je conçois des solutions robustes, évolutives et sécurisées qui allient performance et innovation.",
-    "summary": "Je suis spécialisé dans le développement d'applications web et mobiles, l'intelligence artificielle, et l'automatisation intelligente. J'intègre les derniers LLMs et crée des modèles d'IA sur mesure adaptés aux besoins spécifiques.",
-    "cv_url": "/cv/Dev-AI-cv.pdf"
+    "bio": "Data & AI Engineer spécialisé dans la conception de pipelines de données et de solutions d'intelligence artificielle appliquées aux processus métier. Plus de 3 ans d'expérience , avec une solide expérience complémentaire en développement backend (.NET, ASP.NET Core, API REST) et en architectures distribuées (microservices, messagerie asynchrone, conteneurs).",
+    "summary": "Expérience dans le développement de pipelines d'ingestion, de transformation et de traitement des données, et de systèmes basés sur les LLM et le RAG (LangChain, Ollama) pour le traitement documentaire intelligent et l'exploitation des données internes. Expérience de la facturation électronique réglementaire (Chorus Pro, API PISTE, Factur-X, UBL, CII). Maîtrise de Python, FastAPI, du Machine Learning et du Deep Learning (Scikit-learn, TensorFlow, Keras, PyTorch). Habitué à intégrer des services Data & AI dans des systèmes métiers existants.",
+    "cv_url": "/cv/CV_Jean_elson_data_ia.pdf",
+    "languages": [
+      "Malgache (langue maternelle)",
+      "Français (courant)",
+      "Anglais (technique)"
+    ],
+    "qualities": [
+      "Autonome",
+      "Curieux",
+      "Dynamique",
+      "Esprit d'équipe"
+    ],
+    "interests": [
+      "Programmation",
+      "Arts martiaux",
+      "Football"
+    ]
   },
   "expertise": {
     "core_skills": [
-      "Développement .NET / ASP.NET Core",
-      "Intelligence Artificielle & Machine Learning",
-      "Architectures Microservices",
-      "APIs REST sécurisées",
-      "React & Frontend moderne",
-      "Bases de données (SQL, NoSQL)",
-      "DevOps & CI/CD",
-      "Cloud (Microsoft Azure)",
-      "RAG (Retrieval-Augmented Generation)",
-      "LLMs et LangChain",
-      "N8N && MCP"
+      "Data Engineering : pipelines de données, ETL / ELT",
+      "Apache Spark, Databricks, Airflow, DBT",
+      "Intelligence Artificielle, Machine Learning & Deep Learning",
+      "LLM, VLM et IA multimodale",
+      "RAG (Retrieval-Augmented Generation) et recherche vectorielle",
+      "Agents IA (LangChain, LlamaIndex, MCP, n8n)",
+      "OCR et traitement documentaire intelligent",
+      "Facturation électronique (API PISTE, Chorus Pro, Factur-X, UBL, CII)",
+      "Python & FastAPI",
+      "Développement backend .NET / ASP.NET Core",
+      "Architectures microservices et distribuées",
+      "DevOps, CI/CD et Cloud (Microsoft Azure, AWS)"
     ],
     "technical_expertise": {
-      "backend": [".NET", "ASP.NET Core", "Symfony", "FastAPI"],
-      "frontend": ["React", "Angular", "TypeScript", "Tailwind CSS"],
-      "mobile": ["Flutter"],
-      "ai_ml": ["LangChain", "LangGraph", "LangSmith", "OpenAI", "Ollama", "Llama", "Scikit-learn", "TensorFlow", "Keras", "RAG", "NLP", "VLM"],
-      "data": ["Python", "Pandas", "Power BI", "Oracle", "MySQL", "MongoDB", "Selenium", "Beautiful Soup", "FastAPI"],
-      "devops": ["Docker", "Kubernetes", "Azure DevOps", "GitLab CI/CD", "N8N"]
+      "data_engineering": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "ETL / ELT",
+        "Pipelines d'ingestion et de transformation",
+        "Talend (TOS)",
+        "Apache Spark",
+        "Databricks",
+        "Airflow",
+        "DBT",
+        "Selenium",
+        "Beautiful Soup",
+        "Power BI",
+        "SSIS",
+        "SSAS",
+        "SSRS"
+      ],
+      "databases": [
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server",
+        "MongoDB"
+      ],
+      "vector_databases": [
+        "Qdrant",
+        "pgvector",
+        "Pinecone",
+        "Weaviate"
+      ],
+      "ai_ml": [
+        "LLM",
+        "VLM",
+        "Ollama",
+        "vLLM",
+        "TGI",
+        "llama.cpp",
+        "Llama",
+        "Qwen",
+        "Mistral",
+        "OpenAI",
+        "LangChain",
+        "LlamaIndex",
+        "MCP",
+        "n8n",
+        "RAG",
+        "Embeddings",
+        "Prompt Engineering",
+        "Scikit-learn",
+        "TensorFlow",
+        "Keras",
+        "PyTorch",
+        "OCR"
+      ],
+      "backend": [
+        "Python (FastAPI, Django)",
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "API REST",
+        "SOAP",
+        "GraphQL",
+        "Microservices",
+        "Symfony",
+        "Laravel"
+      ],
+      "frontend": [
+        "React",
+        "Angular"
+      ],
+      "mobile": [
+        "Flutter",
+        "React Native"
+      ],
+      "infrastructure_cloud": [
+        "Docker",
+        "Kubernetes",
+        "Nginx",
+        "Microsoft Azure",
+        "AWS",
+        "Azure DevOps",
+        "GitLab CI/CD",
+        "Redis",
+        "RabbitMQ",
+        "OpenSearch",
+        "Keycloak (OAuth2, JWT)",
+        "OpenBao"
+      ],
+      "e_invoicing": [
+        "API PISTE",
+        "Chorus Pro",
+        "Factur-X",
+        "UBL",
+        "CII",
+        "Flux PDP",
+        "Normes AFNOR"
+      ],
+      "tools": [
+        "Git",
+        "GitLab",
+        "GitHub",
+        "Jupyter",
+        "Google Colab",
+        "Postman",
+        "Swagger",
+        "Jira"
+      ]
     },
     "specializations": [
-      "Intégration IA avancée dans des plateformes existantes",
-      "Création de projets IA de A à Z",
-      "Développement et entraînement de modèles d'IA",
-      "Systèmes embarqués intelligents avec IoT",
-      "Automatisation intelligente avec RAG et LLMs",
-      "Architectures microservices scalables"
+      "Conception de pipelines de données",
+      "Systèmes LLM et RAG pour le traitement documentaire et l'exploitation des données internes",
+      "Agents IA intégrés aux applications existantes",
+      "Déploiements IA on-premise avec des moteurs locaux (Ollama, VLM / Llama)",
+      "Développement et entraînement de modèles de Machine Learning et Deep Learning",
+      "Facturation électronique réglementaire",
+      "Automatisation des workflows métier",
+      "Architectures microservices et distribuées",
+      "Systèmes embarqués intelligents avec IoT"
     ]
   },
   "experiences": [
     {
-      "period": "Fév 2026 - À ce jour",
-      "company": "VISIOcompte",
-      "position": "AI & Data Engineer | LLM, RAG, IA documentaire & Facturation électronique",
-      "location": "Antananarivo, Analamanga, Madagascar",
+      "period": "Février 2026 - Aujourd'hui",
+      "company": "VISION COMPTE",
+      "position": "Data & AI Engineer",
+      "location": "Antananarivo, Madagascar",
       "type": "CDI - Temps plein, Sur site",
-      "duration": "9 mois (en cours)",
-      "description": "Conception et développement de solutions d'intelligence artificielle, de services backend et de VISIOfact, une plateforme de facturation électronique intégrant les exigences techniques et d'interopérabilité de l'écosystème français, en référence aux spécifications AFNOR applicables et aux formats Factur-X, UBL et CII.",
+      "duration": "en cours",
+      "description": "Poste actuel. Conception et développement de solutions IA & Data à forte valeur métier : extraction et traitement de données, services applicatifs, agents RAG intégrés et automatisation des processus. Pilotage de la bascule vers la facturation électronique : transformation des factures historiques en flux normés, interfaçage API PISTE et Chorus Pro, formats Factur-X, UBL et CII, dans une logique de PDP agréée par l'État français et conforme aux normes AFNOR.",
       "key_achievements": [
-        "AI Engineering & IA documentaire : étude et évaluation de solutions OCR (PaddleOCR) et LLM (Qwen) pour l'extraction intelligente de données et l'automatisation des processus métier",
-        "LLM & RAG Engineering : développement de solutions RAG avec Python, LangChain, Ollama et Qdrant, combinant modèles de langage, embeddings et recherche vectorielle",
-        "Facturation électronique : évolution des flux de factures entrantes et sortantes, suivi du cycle de vie et intégration des formats Factur-X, UBL et CII (spécifications AFNOR, écosystème français, API PISTE / Chorus Pro, PDP agréé par l'État)",
-        "Backend & API Engineering : conception de services applicatifs et d'API REST avec Python et FastAPI",
-        "Sécurité applicative : SSO, authentification, JWT, gestion des identités avec Keycloak et gestion des secrets avec OpenBao",
-        "Architecture distribuée & Data : traitements asynchrones avec RabbitMQ, cache Redis, données métier PostgreSQL, recherche vectorielle Qdrant, analyse des logs OpenSearch",
-        "Conteneurisation & CI/CD : Docker et pipelines d'intégration/déploiement continus"
+        "Extraction et collecte de données (Selenium, Beautiful Soup) pour alimenter les pipelines de données métier",
+        "Développement de services applicatifs et d'API orientés données avec FastAPI",
+        "Conception d'agents RAG et d'agents IA intégrés aux applications existantes",
+        "Intégration de moteurs IA locaux (Ollama, VLM / Llama) pour des déploiements on-premise",
+        "Mise en place de la facturation électronique : API PISTE, Chorus Pro, formats Factur-X / UBL / CII et flux PDP agréée par l'État français",
+        "Automatisation des workflows métier pour améliorer la productivité opérationnelle",
+        "Optimisation des applications existantes pour réduire la latence et améliorer les performances",
+        "RabbitMQ pour l'orchestration des messages entre services et OpenSearch pour accélérer la recherche et les requêtes",
+        "Sécurisation : OpenBao pour la gestion des secrets, Keycloak pour la gestion des rôles et des permissions"
       ],
-      "technologies": ["Python", "FastAPI", "LangChain", "Ollama", "LLM", "RAG", "PaddleOCR", "Qwen", "Qdrant", "PostgreSQL", "Redis", "RabbitMQ", "OpenSearch", "Keycloak", "OpenBao", "JWT", "Docker", "CI/CD", "Factur-X", "UBL", "CII", "API PISTE", "Chorus Pro", "PDP"]
-    },
-    {
-      "period": "Juin 2025 - Fév 2026",
-      "company": "ESN ILOMAD",
-      "position": "Développeur .NET / Automatisation IA",
-      "location": "Madagascar",
-      "type": "CDI",
-      "duration": "9 mois",
-      "description": "Développement de services back-end robustes dans une architecture microservices moderne avec déploiement sur Microsoft Azure. Intégration avancée de solutions d'automatisation intelligentes basées sur l'IA générative (RAG, LLMs).",
-      "key_achievements": [
-        "Architecture et développement de services back-end scalables",
-        "Intégration de solutions d'automatisation IA (RAG, LLMs)",
-        "Mise en place de pipelines CI/CD avec Azure DevOps",
-        "Déploiement sur Microsoft Azure (App Service, SQL Database)",
-        "Développement de workflows d'automatisation avec N8N et MCP"
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "Ollama",
+        "LLM",
+        "VLM",
+        "RAG",
+        "Selenium",
+        "Beautiful Soup",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "OpenSearch",
+        "Docker",
+        "Azure",
+        "GitLab",
+        "Keycloak",
+        "OpenBao",
+        "API PISTE",
+        "Chorus Pro",
+        "Factur-X",
+        "UBL",
+        "CII"
       ]
     },
     {
-      "period": "Fév 2024 - Juin 2025",
+      "period": "Juin 2025 - Février 2026",
+      "company": "ESN ILOMAD",
+      "position": "Backend & AI Developer",
+      "location": "Madagascar",
+      "type": "CDI",
+      "duration": "9 mois",
+      "description": "Conception et développement de solutions backend et d'automatisation basées sur l'IA.",
+      "key_achievements": [
+        "Intégration de solutions d'automatisation basées sur l'IA (LLM, RAG, LangChain)",
+        "Développement de services backend dans une architecture microservices",
+        "Conception et implémentation d'API REST sécurisées avec ASP.NET Core",
+        "Gestion des données avec Entity Framework Core et Azure SQL",
+        "Pipelines CI/CD avec Azure DevOps et déploiement sur Microsoft Azure (App Service, Azure SQL)",
+        "Collaboration avec l'équipe projet via Jira et gestion du code source avec GitLab"
+      ],
+      "technologies": [
+        ".NET",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "React",
+        "Docker",
+        "Azure DevOps",
+        "Azure SQL",
+        "GitLab",
+        "Jira",
+        "LLM",
+        "RAG",
+        "LangChain",
+        "MCP"
+      ]
+    },
+    {
+      "period": "Février 2024 - Juin 2025",
       "company": "ESN RTS LINE",
-      "position": "Développeur Fullstack Symfony",
+      "position": "Software Developer - Backend & Full Stack",
       "location": "Madagascar",
       "type": "CDI",
       "duration": "1 an 4 mois",
-      "description": "Développement fullstack d'applications web complexes avec intégration de solutions d'intelligence artificielle pour automatiser des tâches.",
+      "description": "Développement d'applications web full stack (backend .NET, frontend Angular) et intégration d'un chatbot IA basé sur le RAG.",
       "key_achievements": [
-        "Développement robuste de back-ends avec Symfony",
-        "Interfaces modernes avec Angular et React",
-        "Intégration de solutions d'IA pour automatisation",
-        "Tests automatisés (Behat, PHPUnit)",
-        "Déploiement efficace via CI/CD"
+        "Intégration d'un chatbot IA basé sur une approche RAG dans des applications existantes, pour l'exploitation des données métier et l'assistance utilisateur",
+        "Conception et développement d'applications web full stack (backend .NET, frontend Angular) et d'API backend",
+        "Analyse des besoins avec les équipes métier, tests unitaires et fonctionnels",
+        "Amélioration de la performance, de la sécurité et de la maintenabilité"
       ],
-      "technologies": ["Symfony", "Angular", "React", "Webpack", "jQuery", "GitLab", "Docker"]
+      "technologies": [
+        ".NET",
+        "Angular",
+        "Webpack",
+        "jQuery",
+        "Ajax",
+        "Docker",
+        "Kubernetes",
+        "Firebase",
+        "GitLab"
+      ]
     },
     {
-      "period": "Mai - Oct 2023",
+      "period": "Novembre 2024 - Avril 2025",
+      "company": "EMIT - Université de Fianarantsoa",
+      "position": "AI & Machine Learning Engineer - Projets académiques",
+      "location": "Fianarantsoa, Madagascar",
+      "type": "Projets académiques - Mémoire de Master 2",
+      "duration": "6 mois",
+      "description": "Solutions d'IA appliquées à la vision par ordinateur, à l'analyse de données télématiques et aux systèmes conversationnels.",
+      "key_achievements": [
+        "Classification d'images à l'aide de réseaux de neurones convolutifs (CNN)",
+        "Entraînement de modèles de détection d'anomalies sur des données télématiques de véhicules connectés",
+        "Pipelines d'ingestion et de stockage des données télématiques via l'API Geotab",
+        "Tableau de bord de suivi des anomalies et interface cartographique de suivi en temps réel et de reconstruction d'itinéraires",
+        "Assistant conversationnel basé sur le RAG avec LLM, LangChain et Qdrant"
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Scikit-learn",
+        "TensorFlow",
+        "Keras",
+        "LangChain",
+        "Qdrant",
+        "OpenAI",
+        "LLM",
+        "RAG",
+        "MySQL",
+        "Docker",
+        "API Geotab",
+        "Jupyter",
+        "Symfony"
+      ]
+    },
+    {
+      "period": "Mai - Octobre 2023",
       "company": "ESN ARATO",
       "position": "Développeur Backend .NET",
       "location": "Madagascar",
       "type": "Stage / Alternance",
       "duration": "6 mois",
-      "description": "Développement de solutions logicielles incluant applications de gestion hôtelière et plateforme de paris sportifs.",
+      "description": "Backend d'une application de gestion de stock et développement d'une solution de paris sportifs (application mobile et chatbot Messenger).",
       "key_achievements": [
-        "Application de gestion de stock (.NET + Angular)",
-        "Plateforme de paris sportifs avec Flutter",
-        "Architecture microservices scalable",
-        "Bot Messenger intelligent (Ampalibe)"
+        "Backend d'une application de gestion de stock pour l'hôtel Zomatel à Fianarantsoa (.NET, Angular, MySQL)",
+        "Paris sportifs : backend en architecture microservices (Spring Boot) et application mobile Flutter",
+        "Chatbot Messenger avec le framework Ampalibe (Docker, Ngrok, MySQL, GitLab)"
       ],
-      "technologies": [".NET", "Angular", "Flutter", "Docker", "MySQL", "GitLab"]
+      "technologies": [
+        ".NET",
+        "Angular",
+        "Spring Boot",
+        "Flutter",
+        "Ampalibe",
+        "Docker",
+        "Ngrok",
+        "MySQL",
+        "GitLab"
+      ]
     },
     {
-      "period": "Déc 2023 - Avril 2025",
-      "company": "EMIT / EMITECH",
-      "position": "Développeur Back-end & Agent IA",
-      "location": "Madagascar",
-      "type": "Projets d'école, d'équipe & mémoire M2",
-      "duration": "1 an 5 mois",
-      "description": "Parcours académique complet : projets tombola et classification d'images (Symfony, Flutter, CNN) ; mémoire M2 sur système de suivi véhicules avec détection d'anomalies et assistant RAG.",
-      "key_achievements": [
-        "Projets d'école & d'équipe : API Symfony tombola, app Flutter, classification d'images CNN",
-        "Mémoire M2 : pipeline Geotab, modèles ML anomalies véhicules, assistant RAG (Qdrant, LangChain)",
-        "Containerisation Docker complète"
-      ],
-      "technologies": ["Symfony", "Flutter", "FastAPI", "Python", "Docker", "Scikit-learn", "LangChain", "RAG", "Keras", "TensorFlow", "Jupyter"]
-    },
-    {
-      "period": "Sept - Nov 2023",
-      "company": "CHU Andrainjato",
-      "position": "Développeur Back-end & Ingénieur Data Warehouse",
+      "period": "Mai - Octobre 2023",
+      "company": "LAZAN'I BETSILEO",
+      "position": "Développeur .NET",
       "location": "Madagascar",
       "type": "Stage",
-      "duration": "4 mois",
-      "description": "Double mission : plateforme numérique de gestion des rendez-vous médicaux (Symfony, Flutter, React) et data warehouse centralisé avec tableaux de bord Power BI.",
+      "duration": "6 mois",
+      "description": "Plateforme e-commerce de vente de vin.",
       "key_achievements": [
-        "Plateforme digitale : rendez-vous, ordonnances électroniques RGPD-compliant",
-        "Data Warehouse : pipeline ETL Python, Oracle, Power BI"
+        "Gestion des catégories, du panier et des achats"
       ],
-      "technologies": ["Symfony", "React", "Flutter", "MySQL", "Python", "Power BI", "Oracle"]
+      "technologies": [
+        ".NET",
+        "jQuery",
+        "MySQL"
+      ]
     }
   ],
   "projects": [
@@ -152,7 +355,16 @@
         "Dashboard PWA responsive",
         "Notifications et alertes intelligentes"
       ],
-      "technologies": ["React 18", "TypeScript", "Python", "Machine Learning", "LLM", "LangChain", "IoT", "ESP32"],
+      "technologies": [
+        "React 18",
+        "TypeScript",
+        "Python",
+        "Machine Learning",
+        "LLM",
+        "LangChain",
+        "IoT",
+        "ESP32"
+      ],
       "github": "https://github.com/Jeanelsonmahafaly/iot-ia",
       "live": "https://iot-fire.onrender.com/"
     },
@@ -166,7 +378,13 @@
         "Architecture microservices avec Docker",
         "Tests automatisés et débogage fonctionnel"
       ],
-      "technologies": ["Symfony", "React", "TypeScript", "Docker", "MongoDB"]
+      "technologies": [
+        "Symfony",
+        "React",
+        "TypeScript",
+        "Docker",
+        "MongoDB"
+      ]
     },
     {
       "title": "FINTECH - Système de Loteries",
@@ -178,7 +396,12 @@
         "Intégration d'APIs tierces",
         "Architecture distribuée scalable"
       ],
-      "technologies": ["Flutter", "Symfony", "Angular", "API REST"]
+      "technologies": [
+        "Flutter",
+        "Symfony",
+        "Angular",
+        "API REST"
+      ]
     },
     {
       "title": "Classification d'Images Médicales IA",
@@ -190,7 +413,13 @@
         "Métriques de performance avancées",
         "Interface Jupyter pour analyse"
       ],
-      "technologies": ["Python", "PyTorch", "Keras", "TensorFlow", "Jupyter"]
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Keras",
+        "TensorFlow",
+        "Jupyter"
+      ]
     },
     {
       "title": "Business Kintana - Système Hospitalier",
@@ -202,23 +431,36 @@
         "Optimisation des performances",
         "Interface utilisateur intuitive"
       ],
-      "technologies": ["Flutter", "Power BI", "DAX", "Oracle"]
+      "technologies": [
+        "Flutter",
+        "Power BI",
+        "DAX",
+        "Oracle"
+      ]
     }
   ],
   "education": [
     {
-      "degree": "Master 2 (M2) - Ingénierie des Systèmes Informatiques",
-      "institution": "ESMT (École Supérieure Madagascar Technologie)",
-      "year": "2023-2024",
-      "focus": "Systèmes distribués, Intelligence Artificielle"
+      "degree": "Master II - Modélisation et ingénierie informatique",
+      "institution": "EMIT - Université de Fianarantsoa",
+      "year": "2024"
     },
     {
-      "degree": "License - Informatique",
-      "institution": "ESMT",
-      "year": "2021-2023"
+      "degree": "Licence professionnelle - Développement d'applications Internet et Intranet",
+      "institution": "EMIT - Université de Fianarantsoa",
+      "year": "2022"
+    },
+    {
+      "degree": "Baccalauréat scientifique - Série C",
+      "institution": "Lycée Manandriana",
+      "year": "2018"
     }
   ],
   "achievements": [
+    {
+      "title": "Hackathon Master FTE - 2ᵉ place (équipe SUPERNOVA), décembre 2023",
+      "description": "Organisé par ORGAMITECH à Fianarantsoa : application pour une ville intelligente (backend .NET, application Flutter)"
+    },
     {
       "title": "Classification d'images",
       "description": "Réseaux neuronaux convolutifs pour reconnaissance visuelle"
@@ -226,25 +468,19 @@
     {
       "title": "Chatbot intelligent",
       "description": "Système conversationnel avec RAG et LLMs"
-    },
-    {
-      "title": "2ème place Hackathon",
-      "description": "Compétition villes intelligentes"
-    },
-    {
-      "title": "Système IoT intelligent",
-      "description": "Détection d'incendies avec IA embarquée"
     }
   ],
   "faqs": {
-    "about_experience": "Je cumule plus de 2 ans d'expérience dans le développement d'applications web robustes, évolutives et sécurisées. Actuellement AI & Data Engineer (LLM, RAG, IA documentaire & facturation électronique) chez VISIOcompte, j'ai précédemment travaillé chez ILOMAD, RTS Line, ARATO et participé à des projets d'envergure.",
-    "about_ai": "Je suis spécialisé dans l'IA avec expertise en machine learning, deep learning, RAG (Retrieval-Augmented Generation), et intégration de LLMs. Je développe aussi des systèmes embarqués intelligents avec IoT.",
-    "about_tech_stack": "Mon stack technique couvre .NET/ASP.NET Core pour le backend, React/Angular pour le frontend, Flutter pour le mobile, et Python pour la data science et l'IA. Je maîtrise aussi les architectures microservices et le DevOps.",
+    "about_experience": "Je suis actuellement Data & AI Engineer chez VISION COMPTE depuis février 2026. Auparavant : Backend & AI Developer à l'ESN ILOMAD (juin 2025 - février 2026), Software Developer Backend & Full Stack à l'ESN RTS LINE (février 2024 - juin 2025), puis en 2023 des stages à l'ESN ARATO et chez LAZAN'I BETSILEO. J'ai aussi mené des projets académiques en IA (novembre 2024 - avril 2025). Au total plus de 3 ans d'expérience.",
+    "about_ai": "Je conçois des solutions d'IA appliquées aux processus métier : LLM, RAG, agents IA, OCR et traitement documentaire intelligent, avec LangChain et Ollama (y compris en on-premise), ainsi que des modèles de Machine Learning et Deep Learning (Scikit-learn, TensorFlow, Keras, PyTorch). Je développe aussi des systèmes embarqués intelligents avec IoT.",
+    "about_data_engineering": "En data engineering, je développe des pipelines d'ingestion, de transformation et de traitement des données (ETL / ELT) avec Python, Pandas, Talend, Apache Spark, Databricks, Airflow et DBT, avec la collecte de données (Selenium, Beautiful Soup) et le reporting (Power BI, SSIS, SSAS, SSRS).",
+    "about_electronic_invoicing": "Chez VISION COMPTE, je mets en place la facturation électronique réglementaire française : API PISTE, Chorus Pro, formats Factur-X, UBL et CII, flux PDP agréée par l'État et normes AFNOR.",
+    "about_tech_stack": "Mon stack principal est Python et FastAPI pour la data et l'IA (LangChain, Ollama, bases vectorielles), complété par .NET / ASP.NET Core pour le backend, avec PostgreSQL, RabbitMQ, Redis, OpenSearch, Docker, Kubernetes et Azure. J'utilise aussi React, Angular et Flutter.",
     "about_projects": "Mes projets incluent des applications web complètes, des systèmes IoT intelligents, des assistants conversationnels basés sur l'IA, et des solutions de machine learning pour la classification et la prédiction. Mon projet phare en IoT est Smart Fire Guard - un système intelligent de détection d'incendies avec IA embarquée. Vous pouvez le découvrir sur GitHub: https://github.com/Jeanelsonmahafaly/iot-ia et voir la démo en ligne: https://iot-fire.onrender.com/",
     "about_iot_projects": "Oui! J'ai développé 'Smart Fire Guard - Système Anti-Feu Intelligent IoT', une application PWA pour la surveillance et détection d'incendie en temps réel utilisant ESP32 et l'IA/ML. C'est un système intelligent qui combine LangChain et des modèles IA pour analyser les données des capteurs. Vous pouvez voir le code sur GitHub (https://github.com/Jeanelsonmahafaly/iot-ia) et la démo live (https://iot-fire.onrender.com/). C'est du vrai IoT en production!",
     "smart_fire_guard_link": "Bien sûr! Le projet Smart Fire Guard est disponible en ligne: GitHub: https://github.com/Jeanelsonmahafaly/iot-ia | Démo Live: https://iot-fire.onrender.com/ Ce projet démontre comment intégrer l'IA et l'IoT pour créer des solutions intelligentes et pratiques.",
-    "work_with_me": "Je suis disponible pour des projets impliquant développement backend, frontend, IA/ML, ou des solutions complètes fullstack. Je peux aussi intégrer l'IA dans vos plateformes existantes et développer des systèmes IoT intelligents.",
-    "contact": "Vous pouvez me contacter par email à jelsonmahafaly@gmail.com ou par téléphone au +261 34 21 166 56. Vous pouvez aussi consulter mon CV en téléchargeant le PDF depuis le portfolio."
+    "work_with_me": "Je suis disponible pour des projets de data engineering, d'IA / ML (LLM, RAG, agents, traitement documentaire), de développement backend ou de solutions complètes. Je peux aussi intégrer l'IA dans vos plateformes existantes et développer des systèmes IoT intelligents.",
+    "contact": "Vous pouvez me contacter par email à jelsonmahafaly@gmail.com ou par téléphone au +261 34 72 166 56. Vous pouvez aussi consulter mon CV en téléchargeant le PDF depuis le portfolio."
   },
   "conversation_starters": [
     "Parlez-moi de votre expérience",

@@ -66,8 +66,8 @@ const Navigation = () => {
 
   const downloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/cv/Dev-AI-cv.pdf';
-    link.download = 'Dev-AI-cv.pdf';
+    link.href = '/cv/CV_Jean_elson_data_ia.pdf';
+    link.download = 'CV_Jean_elson_data_ia.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

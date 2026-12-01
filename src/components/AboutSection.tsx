@@ -41,7 +41,7 @@ const AboutSection = () => {
   ];
 
   const stats = [
-    { number: "2+", label: t('about.yearsExperience') },
+    { number: "3+", label: t('about.yearsExperience') },
     { number: "3", label: t('about.partners') },
     { number: "15+", label: t('about.projects') },
     { number: "100%", label: t('about.satisfaction') }

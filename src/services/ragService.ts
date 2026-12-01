@@ -86,20 +86,15 @@ export function retrieveRelevantContext(
   // TOUJOURS inclure le profil + contact comme base
   if (knowledgeBase.profile) {
     relevantSections.push(
-      `PROFIL:\n- Nom: ${knowledgeBase.profile.name}\n- Titre: ${knowledgeBase.profile.title}\n- Bio: ${knowledgeBase.profile.bio}\n- Résumé: ${knowledgeBase.profile.summary}\n- Email: ${knowledgeBase.profile.email}\n- Téléphone: ${knowledgeBase.profile.phone}\n- Localisation: ${knowledgeBase.profile.location}\n- CV: ${knowledgeBase.profile.cv_url}`
+      `PROFIL:\n- Nom: ${knowledgeBase.profile.name}\n- Titre: ${knowledgeBase.profile.title}\n- Bio: ${knowledgeBase.profile.bio}\n- Résumé: ${knowledgeBase.profile.summary}\n- Email: ${knowledgeBase.profile.email}\n- Téléphone: ${knowledgeBase.profile.phone}\n- Localisation: ${knowledgeBase.profile.location}\n- CV: ${knowledgeBase.profile.cv_url}\n- Langues: ${(knowledgeBase.profile.languages || []).join(', ')}\n- Qualités: ${(knowledgeBase.profile.qualities || []).join(', ')}\n- Centres d'intérêt: ${(knowledgeBase.profile.interests || []).join(', ')}`
     );
   }
 
-  // EXPÉRIENCES : scorer chaque expérience et garder celles pertinentes (ou les 3 dernières)
+  // EXPÉRIENCES : toujours le parcours complet (il est court), dans l'ordre de la base,
+  // pour que l'assistant n'oublie aucun poste.
   if (knowledgeBase.experiences?.length) {
-    const scored = knowledgeBase.experiences.map((exp) => ({
-      exp,
-      score: scoreText(queryTokens, sectionToText(exp)),
-    }));
-    const relevant = scored.filter((s) => s.score >= 0.15).sort((a, b) => b.score - a.score);
-    const toInclude = relevant.length > 0 ? relevant : scored.slice(0, 3);
-    const experienceText = toInclude
-      .map(({ exp }) => `- [${exp.period}] ${exp.position} @ ${exp.company} (${exp.type || ''}, ${exp.duration || ''}) : ${exp.description}\n  Réalisations: ${(exp.key_achievements || []).join(' ; ')}\n  Technologies: ${(exp.technologies || []).join(', ')}`)
+    const experienceText = knowledgeBase.experiences
+      .map((exp) =>`- [${exp.period}] ${exp.position} @ ${exp.company} (${exp.type || ''}, ${exp.duration || ''}) : ${exp.description}\n  Réalisations: ${(exp.key_achievements || []).join(' ; ')}\n  Technologies: ${(exp.technologies || []).join(', ')}`)
       .join('\n');
     relevantSections.push(`EXPÉRIENCES PROFESSIONNELLES:\n${experienceText}`);
   }
@@ -120,7 +115,9 @@ export function retrieveRelevantContext(
 
   // EXPERTISE
   if (knowledgeBase.expertise) {
-    const expertiseText = `Compétences clés: ${(knowledgeBase.expertise.core_skills || []).join(', ')}.\nSpécialisations: ${(knowledgeBase.expertise.specializations || []).join(', ')}.\nBackend: ${(knowledgeBase.expertise.technical_expertise?.backend || []).join(', ')}.\nFrontend: ${(knowledgeBase.expertise.technical_expertise?.frontend || []).join(', ')}.\nMobile: ${(knowledgeBase.expertise.technical_expertise?.mobile || []).join(', ')}.\nIA/ML: ${(knowledgeBase.expertise.technical_expertise?.ai_ml || []).join(', ')}.\nData: ${(knowledgeBase.expertise.technical_expertise?.data || []).join(', ')}.\nDevOps: ${(knowledgeBase.expertise.technical_expertise?.devops || []).join(', ')}`;
+    const expertiseText = `Compétences clés: ${(knowledgeBase.expertise.core_skills || []).join(', ')}.\nSpécialisations: ${(knowledgeBase.expertise.specializations || []).join(', ')}.\n${Object.entries(knowledgeBase.expertise.technical_expertise || {})
+      .map(([category, items]) => `${category.replace(/_/g, ' ')}: ${(items as string[]).join(', ')}`)
+      .join('.\n')}`;
     // Inclure si le score est pertinent ou si la requête est générique (peu de tokens)
     if (queryTokens.length === 0 || scoreText(queryTokens, expertiseText) >= 0.15 || queryTokens.some((t) => /^(net|react|ia|ai|python|docker|azure|langchain|llm|rag|ml|flutter|symfony|typescript|node|fastapi|sql|devop|cloud|stack|techno|compet|skill)/.test(t))) {
       relevantSections.push(`EXPERTISE TECHNIQUE:\n${expertiseText}`);
@@ -132,9 +129,7 @@ export function retrieveRelevantContext(
     const educationText = knowledgeBase.education
       .map((edu) => `- [${edu.year}] ${edu.degree} @ ${edu.institution}${edu.focus ? ` — Focus: ${edu.focus}` : ''}`)
       .join('\n');
-    if (scoreText(queryTokens, sectionToText(knowledgeBase.education)) >= 0.15 || queryTokens.some((t) => /^(form|diplom|ecol|etud|master|licence|licence|diplom)/.test(t)) || queryTokens.length === 0) {
-      relevantSections.push(`FORMATION ACADÉMIQUE:\n${educationText}`);
-    }
+    relevantSections.push(`FORMATION ACADÉMIQUE:\n${educationText}`);
   }
 
   // ACCOMPLISSEMENTS
@@ -142,9 +137,7 @@ export function retrieveRelevantContext(
     const achievementText = knowledgeBase.achievements
       .map((ach) => `- ${ach.title}: ${ach.description}`)
       .join('\n');
-    if (scoreText(queryTokens, sectionToText(knowledgeBase.achievements)) >= 0.15 || queryTokens.some((t) => /^(award|hack|recompens|prix|accompl|realisat|succes)/.test(t))) {
-      relevantSections.push(`ACCOMPLISSEMENTS:\n${achievementText}`);
-    }
+    relevantSections.push(`ACCOMPLISSEMENTS:\n${achievementText}`);
   }
 
   // FAQ : matcher sur les clés ET le contenu
