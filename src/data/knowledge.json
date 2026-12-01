@@ -165,7 +165,7 @@
   "experiences": [
     {
       "period": "Février 2026 - Aujourd'hui",
-      "company": "VISION COMPTE",
+      "company": "VISIOcompte",
       "position": "Data & AI Engineer",
       "location": "Antananarivo, Madagascar",
       "type": "CDI - Temps plein, Sur site",
@@ -175,8 +175,9 @@
         "Extraction et collecte de données (Selenium, Beautiful Soup) pour alimenter les pipelines de données métier",
         "Développement de services applicatifs et d'API orientés données avec FastAPI",
         "Conception d'agents RAG et d'agents IA intégrés aux applications existantes",
+        "Traitement intelligent des documents : extraction et exploitation des données",
         "Intégration de moteurs IA locaux (Ollama, VLM / Llama) pour des déploiements on-premise",
-        "Mise en place de la facturation électronique : API PISTE, Chorus Pro, formats Factur-X / UBL / CII et flux PDP agréée par l'État français",
+        "Création de la plateforme de facturation électronique : API PISTE, Chorus Pro, formats Factur-X / UBL / CII et flux PDP agréée par l'État français",
         "Automatisation des workflows métier pour améliorer la productivité opérationnelle",
         "Optimisation des applications existantes pour réduire la latence et améliorer les performances",
         "RabbitMQ pour l'orchestration des messages entre services et OpenSearch pour accélérer la recherche et les requêtes",
@@ -206,6 +207,12 @@
         "Factur-X",
         "UBL",
         "CII"
+      ],
+      "main_roles": [
+        "Développement IA : agents RAG et agents IA, modèles locaux",
+        "Traitement intelligent des documents",
+        "Collecte de données et pipelines",
+        "Création de la plateforme de facturation électronique (Factur-X, UBL, CII)"
       ]
     },
     {
@@ -471,10 +478,10 @@
     }
   ],
   "faqs": {
-    "about_experience": "Je suis actuellement Data & AI Engineer chez VISION COMPTE depuis février 2026. Auparavant : Backend & AI Developer à l'ESN ILOMAD (juin 2025 - février 2026), Software Developer Backend & Full Stack à l'ESN RTS LINE (février 2024 - juin 2025), puis en 2023 des stages à l'ESN ARATO et chez LAZAN'I BETSILEO. J'ai aussi mené des projets académiques en IA (novembre 2024 - avril 2025). Au total plus de 3 ans d'expérience.",
+    "about_experience": "Je suis actuellement Data & AI Engineer chez VISIOcompte depuis février 2026. Auparavant : Backend & AI Developer à l'ESN ILOMAD (juin 2025 - février 2026), Software Developer Backend & Full Stack à l'ESN RTS LINE (février 2024 - juin 2025), puis en 2023 des stages à l'ESN ARATO et chez LAZAN'I BETSILEO. J'ai aussi mené des projets académiques en IA (novembre 2024 - avril 2025). Au total plus de 3 ans d'expérience.",
     "about_ai": "Je conçois des solutions d'IA appliquées aux processus métier : LLM, RAG, agents IA, OCR et traitement documentaire intelligent, avec LangChain et Ollama (y compris en on-premise), ainsi que des modèles de Machine Learning et Deep Learning (Scikit-learn, TensorFlow, Keras, PyTorch). Je développe aussi des systèmes embarqués intelligents avec IoT.",
     "about_data_engineering": "En data engineering, je développe des pipelines d'ingestion, de transformation et de traitement des données (ETL / ELT) avec Python, Pandas, Talend, Apache Spark, Databricks, Airflow et DBT, avec la collecte de données (Selenium, Beautiful Soup) et le reporting (Power BI, SSIS, SSAS, SSRS).",
-    "about_electronic_invoicing": "Chez VISION COMPTE, je mets en place la facturation électronique réglementaire française : API PISTE, Chorus Pro, formats Factur-X, UBL et CII, flux PDP agréée par l'État et normes AFNOR.",
+    "about_electronic_invoicing": "Chez VISIOcompte, je crée la plateforme de facturation électronique réglementaire française : API PISTE, Chorus Pro, formats Factur-X, UBL et CII, flux PDP agréée par l'État et normes AFNOR.",
     "about_tech_stack": "Mon stack principal est Python et FastAPI pour la data et l'IA (LangChain, Ollama, bases vectorielles), complété par .NET / ASP.NET Core pour le backend, avec PostgreSQL, RabbitMQ, Redis, OpenSearch, Docker, Kubernetes et Azure. J'utilise aussi React, Angular et Flutter.",
     "about_projects": "Mes projets incluent des applications web complètes, des systèmes IoT intelligents, des assistants conversationnels basés sur l'IA, et des solutions de machine learning pour la classification et la prédiction. Mon projet phare en IoT est Smart Fire Guard - un système intelligent de détection d'incendies avec IA embarquée. Vous pouvez le découvrir sur GitHub: https://github.com/Jeanelsonmahafaly/iot-ia et voir la démo en ligne: https://iot-fire.onrender.com/",
     "about_iot_projects": "Oui! J'ai développé 'Smart Fire Guard - Système Anti-Feu Intelligent IoT', une application PWA pour la surveillance et détection d'incendie en temps réel utilisant ESP32 et l'IA/ML. C'est un système intelligent qui combine LangChain et des modèles IA pour analyser les données des capteurs. Vous pouvez voir le code sur GitHub (https://github.com/Jeanelsonmahafaly/iot-ia) et la démo live (https://iot-fire.onrender.com/). C'est du vrai IoT en production!",

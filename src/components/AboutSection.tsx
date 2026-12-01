@@ -134,7 +134,7 @@ const AboutSection = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="w-2 h-2 bg-[#10B981] rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span className="text-gray-300">{t('about.careerVisionCompte')} <strong className="text-[#10B981]">VISION COMPTE</strong> {t('about.careerVisionCompteDesc')}</span>
+                    <span className="text-gray-300">{t('about.careerVisionCompte')} <strong className="text-[#10B981]">VISIOcompte</strong> {t('about.careerVisionCompteDesc')}</span>
                   </li>
                 </ul>
               </div>
@@ -192,7 +192,7 @@ const AboutSection = () => {
                   <Trophy className="w-6 h-6 text-[#10B981]" />
                   <div>
                     <div className="font-semibold text-white text-sm">Agents RAG & IA</div>
-                    <div className="text-gray-400 text-xs">Contribution chez VISION COMPTE</div>
+                    <div className="text-gray-400 text-xs">Contribution chez VISIOcompte</div>
                   </div>
                 </div>
               </div>

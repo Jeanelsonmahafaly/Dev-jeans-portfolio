@@ -58,7 +58,7 @@ const Portfolio = () => {
       ]
     },
     {
-      title: "Vision Compte — Facturation électronique & PDP",
+      title: "VISIOcompte — Facturation électronique & PDP",
       description:
         "Mise en place d'une architecture applicative claire et robuste pour la facturation électronique : sécurité des secrets, gestion des accès, orchestration des messages et optimisation des recherches. Le tout aligné avec un flux PDP agréé par l'État français.",
       technologies: ["Python", "FastAPI", "OpenBao", "Keycloak", "RabbitMQ", "OpenSearch", "API PISTE", "Chorus Pro", "Factur-X", "UBL", "CII"],

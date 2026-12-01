@@ -94,7 +94,7 @@ export function retrieveRelevantContext(
   // pour que l'assistant n'oublie aucun poste.
   if (knowledgeBase.experiences?.length) {
     const experienceText = knowledgeBase.experiences
-      .map((exp) =>`- [${exp.period}] ${exp.position} @ ${exp.company} (${exp.type || ''}, ${exp.duration || ''}) : ${exp.description}\n  Réalisations: ${(exp.key_achievements || []).join(' ; ')}\n  Technologies: ${(exp.technologies || []).join(', ')}`)
+      .map((exp) =>`- [${exp.period}] ${exp.position} @ ${exp.company} (${exp.type || ''}, ${exp.duration || ''}) : ${exp.description}\n  Rôles principaux: ${(exp.main_roles || []).join(' ; ') || '—'}\n  Réalisations: ${(exp.key_achievements || []).join(' ; ')}\n  Technologies: ${(exp.technologies || []).join(', ')}`)
       .join('\n');
     relevantSections.push(`EXPÉRIENCES PROFESSIONNELLES:\n${experienceText}`);
   }

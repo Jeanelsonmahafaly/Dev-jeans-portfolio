@@ -141,7 +141,8 @@
     "tasks": "Missions principales",
     "missionsCompleted": "Missions réalisées",
     "technologies": "Technologies",
-    "achievements": "Réalisations"
+    "achievements": "Réalisations",
+    "details": "Voir les détails"
   },
   "projects": {
     "title": "Mes Projets",
